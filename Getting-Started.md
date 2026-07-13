@@ -25,6 +25,8 @@ apps like this one, not a sign anything's wrong.
 Open the Import tab. You can either browse for a file already on your computer, drag a file
 straight in, or paste a Twitch/YouTube/etc. URL and let HERMES download it for you.
 
+![The Import tab with a URL field, file browser button, and recent clips list](images/02_import.png)
+
 ## 3. Edit it
 
 Send the clip to the Editor. From here:
@@ -38,10 +40,14 @@ Send the clip to the Editor. From here:
 There's a `?` help button next to every section in the app if you get stuck, and a one-time
 walkthrough that shows up the first time you open each tab.
 
+![The Editor's Layout tab showing a game/cam split with a draggable seam](images/03_editor_layout.png)
+
 ## 4. Render and export
 
 Hit Render in the Editor. Once it's done, head to Export - your finished file is ready to save,
 and there's a one-click button to open YouTube's upload page with the file ready to drag in.
+
+![The Export tab with the finished file ready to save and a one-click YouTube upload button](images/09_export.png)
 
 That's it. Import, edit, render, export - repeat for your next clip.
 

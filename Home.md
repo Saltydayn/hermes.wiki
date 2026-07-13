@@ -26,8 +26,9 @@ It's free, no ads, and nothing is ever paywalled.
 
 ## Screenshots
 
-Coming soon - this page will get a full visual walkthrough shortly. For now, everything below is
-accurate, just text-only.
+![The Editor mid-edit, showing the layout tab with a game/cam split and inspector panel](images/03_editor_layout.png)
+
+The Editor mid-edit. More screenshots throughout the [Editor Guide](Editor-Guide) below.
 
 ## Get in touch
 

@@ -17,6 +17,8 @@ Boxes resize by dragging their corners or edges. Five layout slots let you save 
 often (a "gameplay + cam" setup, a "single panel" setup, etc.) so you're not rebuilding the same
 layout every time.
 
+![The Editor's Layout tab showing a game/cam split with a draggable seam](images/03_editor_layout.png)
+
 ## Keyframes
 
 Want your layout to change over time - the cam box growing during a big moment, a highlight box
@@ -31,6 +33,8 @@ wherever you want in the output. Useful for boss-bar callouts, chat reactions, a
 picked out and enlarged. Each highlight can be keyframed independently, including popping in and
 out of visibility at specific times.
 
+![A highlight box overlaid picture-in-picture style on the composited preview](images/04_editor_highlight.png)
+
 ## Cuts and audio regions
 
 The timeline is frame-accurate. Press once to mark the start of a cut, press again to mark the
@@ -38,9 +42,13 @@ end - the removed section turns into a red band you can right-click to restore i
 mind. Multiple cuts are fine; playback and render both skip the removed sections automatically,
 video and audio staying in sync.
 
+![The Editor's timeline showing cut markers and a red removed-section band](images/06_editor_timeline.png)
+
 Audio: there's a whole-clip volume control, plus the ability to mark specific regions of the
 timeline and adjust their volume independently - handy for a section that's too quiet or a sudden
 loud moment you want to tame, without touching the rest of the clip.
+
+![The Editor's audio waveform lane with a per-region volume adjustment](images/07_editor_audio.png)
 
 ## Branding and watermark
 
@@ -48,6 +56,8 @@ Add one or more image overlays (a logo, a subscribe reminder, whatever) - drag t
 handles to resize, lock the aspect ratio or stretch freely, adjust opacity. There's also a
 separate name-plate option (your name/handle burned in, left/center/right on the seam) if you want
 that instead of or alongside image branding.
+
+![The Branding tab with an image overlay placed and resize handles visible](images/05_editor_branding.png)
 
 ## Render
 
@@ -62,6 +72,8 @@ Rendering happens in the Editor itself (not Export) so it always works against y
 trim points, cuts, keyframes, everything. Export then takes that rendered file and gets it out the
 door.
 
+![The Editor's render options with Eco/Performance mode and progress bar](images/08_editor_render.png)
+
 ## Undo/redo, autosave, and other safety nets
 
 Every edit is undoable (multi-step, not just one level back). Your edits autosave per-clip as you
@@ -73,3 +85,5 @@ gets unwieldy fast.
 
 Press `?` anywhere in the Editor for the full cheat sheet - it's always up to date with whatever
 keys are actually bound (including the QWERTZ/QWERTY layout choice from Home).
+
+![The Editor's keyboard shortcuts cheat sheet dialog](images/12_cheatsheet.png)
