@@ -13,8 +13,8 @@ Two layout modes:
 - **Single panel** - one content area filling the frame, plus a branding/fill area. Good when you
   don't need a cam feed, or want the whole frame on the action.
 
-Boxes resize by dragging their corners or edges. Five layout slots let you save presets you use
-often (a "gameplay + cam" setup, a "single panel" setup, etc.) so you're not rebuilding the same
+Boxes resize by dragging their corners or edges. Layout slots (add as many as you like) let you
+save presets you use often (a "gameplay + cam" setup, a "single panel" setup, etc.) so you're not rebuilding the same
 layout every time.
 
 ![The Editor's Layout tab showing a game/cam split with a draggable seam](images/03_editor_layout.png)
@@ -55,7 +55,8 @@ loud moment you want to tame, without touching the rest of the clip.
 Add one or more image overlays (a logo, a subscribe reminder, whatever) - drag to place, drag the
 handles to resize, lock the aspect ratio or stretch freely, adjust opacity. There's also a
 separate name-plate option (your name/handle burned in, left/center/right on the seam) if you want
-that instead of or alongside image branding.
+that instead of or alongside image branding. The name plate uses the same font as your subtitles,
+and handles umlauts and accents.
 
 ![The Branding tab with an image overlay placed and resize handles visible](images/05_editor_branding.png)
 
@@ -69,7 +70,10 @@ Two performance modes:
   anything else demanding at the same time.
 
 Rendering happens in the Editor itself (not Export) so it always works against your live edit -
-trim points, cuts, keyframes, everything. Export then takes that rendered file and gets it out the
+trim points, cuts, keyframes, everything. If you set up subtitles in
+[Subtitle Studio](Subtitle-Studio), they show up in the Editor's preview and get burned into the
+render too. Changed the cuts since you transcribed? Render asks before burning in subtitles that
+no longer line up. Export then takes that rendered file and gets it out the
 door.
 
 ![The Editor's render options with Eco/Performance mode and progress bar](images/08_editor_render.png)
@@ -77,7 +81,8 @@ door.
 ## Undo/redo, autosave, and other safety nets
 
 Every edit is undoable (multi-step, not just one level back). Your edits autosave per-clip as you
-work - close the app and come back later, your progress on that clip is still there. There's also
+work - close the app and come back later, your progress on that clip is still there. HERMES
+remembers your last 200 clips by default; you can change that on Home under Settings. There's also
 a guardrail on very long source files (over about 10 minutes) since editing something that long
 gets unwieldy fast.
 

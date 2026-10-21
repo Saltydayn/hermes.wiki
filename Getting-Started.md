@@ -5,16 +5,17 @@ This walks you through installing HERMES and making your first Short, start to f
 
 ## 1. Get it
 
-Head to the [Releases page](https://github.com/Saltydayn/hermes/releases) and grab one of two
-options:
+Head to the [Releases page](https://github.com/Saltydayn/hermes/releases) and grab
+`HERMES-...-setup.exe`. It runs a normal setup, adds a Start Menu entry, and needs no admin
+rights. Your import and export folders are in `Videos\HERMES`, where they're easy to find.
 
-- **Portable zip** - unzip it anywhere (Desktop, a USB stick, wherever) and run `HERMES.exe`.
-  Nothing is installed; your settings and clips live inside that folder. Delete the folder and
-  it's completely gone.
-- **Installer** - runs a normal setup, adds a Start Menu entry, no admin rights needed.
+ffmpeg (the engine that does the actual video encoding) isn't inside the download, to keep it
+small. The first time something needs it, HERMES offers to grab it for you with one click.
 
-Either way, everything you need is already inside the download - including ffmpeg, which does
-the actual video encoding under the hood. You never have to go find or install that separately.
+From then on HERMES updates itself: when a new version is out, you get a banner on Home with an
+**Update now** button.
+
+![The Home tab with the module cards and settings](images/01_home.png)
 
 Windows will probably show a "Windows protected your PC" warning the first time you run it,
 since the app isn't code-signed yet. Click **More info -> Run anyway**. That's normal for small
@@ -42,7 +43,15 @@ walkthrough that shows up the first time you open each tab.
 
 ![The Editor's Layout tab showing a game/cam split with a draggable seam](images/03_editor_layout.png)
 
-## 4. Render and export
+## 4. Add subtitles (optional)
+
+Want the words on screen? Grab a speech model in the Downloads tab, then open Subtitle Studio:
+transcribe, fix any words, pick a style, and hit **Apply & Render**. The full walkthrough is on
+the [Subtitle Studio](Subtitle-Studio) page.
+
+![Subtitle Studio with a transcript, the timeline, and the 9:16 preview](images/13_subtitle_studio.png)
+
+## 5. Render and export
 
 Hit Render in the Editor. Once it's done, head to Export - your finished file is ready to save,
 and there's a one-click button to open YouTube's upload page with the file ready to drag in.
@@ -54,4 +63,6 @@ That's it. Import, edit, render, export - repeat for your next clip.
 ## Something not working?
 
 Check the [Editor In Detail](Editor-Guide) page for the deeper explanation of any feature, or use
-the in-app feedback/bug-report buttons (About tab) to let us know directly.
+the in-app feedback/bug-report buttons (About tab) to let me know directly. The bug report window
+has an "Open log folder" button; sending that log file along on
+[Discord](https://discord.gg/XhraUHSjSf) helps a lot.
